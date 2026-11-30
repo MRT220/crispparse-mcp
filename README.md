@@ -1,3 +1,5 @@
+[![API](https://img.shields.io/endpoint?url=https%3A%2F%2Fapi.crispparse.com%2Fv1%2Fbadge%3Fmetric%3Dstatus)](https://crispparse.com) [![x402](https://img.shields.io/endpoint?url=https%3A%2F%2Fapi.crispparse.com%2Fv1%2Fbadge%3Fmetric%3Dx402)](https://crispparse.com) [![MCP](https://img.shields.io/endpoint?url=https%3A%2F%2Fapi.crispparse.com%2Fv1%2Fbadge%3Fmetric%3Dmcp)](https://registry.modelcontextprotocol.io)
+
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/goldmarklabs/crispparse-mcp) [![CrispParse MCP on mcprush](https://mcprush.com/badge/crispparse-mcp/score.svg)](https://mcprush.com/to/crispparse-mcp?ref=badge)
 
 [![mcptry](https://mcptry.com/badge/io.github.goldmarklabs/crispparse)](https://mcptry.com/servers/io.github.goldmarklabs/crispparse)
@@ -85,3 +87,9 @@ MIT — see [LICENSE](./LICENSE).
 * **Zero-Setup URL Prefix (`GET /r/<url>`):** Prepend `https://api.crispparse.com/r/` to any URL (e.g., `https://api.crispparse.com/r/https://example.com`) for instant LLM-ready Markdown (`text/markdown`), real token-savings headers (`X-CrispParse-Tokens-Saved`), 10/hr keyless preview, or autonomous `x402` Base Mainnet USDC micro-settlement.
 * **Indirect Prompt-Injection Shield (`security_audit`):** Automatically strips hidden CSS injection vectors (`display:none`, `visibility:hidden`, `opacity:0`, `font-size:0`, `[hidden]`) before Markdown conversion and returns a structured `security_audit` report (`prompt_injection_detected`, `threat_level`, `hidden_vectors_stripped`, `matched_rules`) on every response.
 * **Tier-1 Fast Markdown (`crispparse_extract_fast` / `POST /v1/extract/fast`):** 1-credit (`$0.00165` Base USDC) deterministic Markdown extraction with C2PA provenance and Prompt-Injection Shield (`0` credits charged if JS rendering is required).
+
+## Multi-Agent Plugin & Skill Install
+- **Claude Code:** `/plugin marketplace add goldmarklabs/crispparse-mcp` then `/plugin install crispparse`
+- **Cursor IDE:** `/add-plugin goldmarklabs/crispparse-mcp`
+- **Gemini CLI:** `gemini extensions install https://github.com/goldmarklabs/crispparse-mcp`
+- **Codex CLI:** `$skill-installer https://github.com/goldmarklabs/crispparse-mcp`
