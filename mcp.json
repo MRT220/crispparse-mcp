@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "crispparse": {
+      "command": "npx",
+      "args": ["-y", "crispparse-mcp"]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "crispparse",
+  "version": "1.1.0",
+  "description": "Deterministic web-to-Markdown, JSON-LD, and C2PA provenance extraction for AI agents.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "crispparse": {
+      "command": "npx",
+      "args": ["-y", "crispparse-mcp"]
+    }
+  }
+}
