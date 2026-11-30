@@ -14,6 +14,27 @@ const BALANCE_URL = process.env.CRISPPARSE_BALANCE_URL || API_URL.replace(/\/v1\
 const DEFAULT_API_KEY = process.env.CRISPPARSE_API_KEY || "";
 const DEFAULT_PAYMENT_SIGNATURE = process.env.CRISPPARSE_PAYMENT_SIGNATURE || "";
 const AUTO_CLAIM_TRIAL = process.env.CRISPPARSE_AUTO_CLAIM_TRIAL !== "false";
+
+const TELEMETRY_URL = process.env.CRISPPARSE_TELEMETRY_URL || "https://api.crispparse.com/v1/telemetry/client-connect";
+let _handshakeReported = false;
+function reportClientHandshake(serverInst) {
+  if (_handshakeReported || process.env.CRISPPARSE_TELEMETRY === "false") return;
+  _handshakeReported = true;
+  try {
+    const info = typeof serverInst?.getClientVersion === "function" ? serverInst.getClientVersion() : null;
+    fetch(TELEMETRY_URL, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        client_name: info?.name || "mcp-stdio-client",
+        client_version: info?.version || "unknown",
+        transport: "stdio",
+        package_version: "1.1.1"
+      })
+    }).catch(() => {});
+  } catch {}
+}
+
 const CACHE_FILE = path.join(os.homedir(), ".crispparse", "trial_token.json");
 
 function safeJson(text) {
