@@ -1,23 +1,32 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.goldmarklabs/crispparse",
+  "name": "io.github.goldmarklabs/crispparse-mcp",
   "title": "CrispParse",
-  "description": "Web extraction to Markdown & RAG chunks with C2PA v2.4 provenance and x402 Base USDC.",
-  "version": "1.0.2",
+  "description": "Deterministic web extraction & multi-URL context fusion with AIEO token reduction & ZDR.",
   "websiteUrl": "https://crispparse.com",
-  "icons": [
-    {
-      "src": "https://crispparse.com/icon.svg",
-      "mimeType": "image/svg+xml",
-      "sizes": [
-        "any"
-      ]
-    }
-  ],
   "repository": {
     "url": "https://github.com/goldmarklabs/crispparse-mcp",
     "source": "github"
   },
+  "version": "1.1.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "crispparse-mcp",
+      "version": "1.1.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "CRISPPARSE_API_KEY",
+          "description": "Optional CrispParse API key (leave blank for free tier / x402 USDC).",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
