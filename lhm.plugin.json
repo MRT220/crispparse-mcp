@@ -20,5 +20,7 @@
       "pengekstrakan-web",
       "crawling"
     ]
-  }
+  },
+  "name": "CrispParse MCP",
+  "description": "Deterministic web-to-Markdown & RAG extraction MCP server with 82% token reduction and Zero-Risk billing. 支持中文网页抓取 · 日本語スクレイピング · 한국어 웹 추출 · Pengekstrakan Web AI · Extracción Web IA."
 }
