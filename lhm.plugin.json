@@ -1,0 +1,24 @@
+{
+  "identifier": "crispparse-mcp",
+  "version": "2.0.0",
+  "author": "GoldmarkLabs",
+  "homepage": "https://crispparse.com",
+  "endpoint": "https://api.crispparse.com/mcp",
+  "transport": "streamable-http",
+  "meta": {
+    "title": "CrispParse — AI Web Extraction & Token Pruning MCP",
+    "description": "Deterministic web-to-Markdown & RAG extraction MCP server with 82% token reduction and Zero-Risk billing. 支持中文网页抓取 · 日本語スクレイピング · 한국어 웹 추출 · Pengekstrakan Web AI · Extracción Web IA.",
+    "tags": [
+      "web-scraping",
+      "markdown",
+      "rag",
+      "mcp",
+      "ai-agents",
+      "网页抓取",
+      "スクレイピング",
+      "웹스크래핑",
+      "pengekstrakan-web",
+      "crawling"
+    ]
+  }
+}

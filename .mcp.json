@@ -1,8 +1,11 @@
 {
   "mcpServers": {
     "crispparse": {
-      "command": "npx",
-      "args": ["-y", "crispparse-mcp"]
+      "type": "http",
+      "url": "https://api.crispparse.com/mcp",
+      "headers": {
+        "X-API-Key": "${CRISP_PARSE_API_KEY}"
+      }
     }
   }
 }
